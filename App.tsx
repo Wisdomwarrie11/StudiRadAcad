@@ -134,6 +134,7 @@ const App: React.FC = () => {
           <Route path="freshers" element={<FreshersPage />} />
           <Route path="terms" element={<TermsOfService />} />
           <Route path="services" element={<ServicesPage />} />
+          <Route path="privacy-policy" element={<PrivacyPolicy />} />
 
 
           {/* Resources */}
