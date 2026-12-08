@@ -17,7 +17,7 @@ const PrivacyPolicy: React.FC = () => {
             STUDIRAD PRIVACY POLICY
           </h1>
           <p className="text-sm font-medium text-slate-500">
-            Effective date: <span className="text-slate-800 font-semibold">8 December 2026</span>
+            Effective date: <span className="text-slate-800 font-semibold">1st January 2026</span>
           </p>
         </div>
 
